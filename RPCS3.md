@@ -1,6 +1,6 @@
-Yep, it work you need set wiimote gamepad in slot 7 and in slot 1 like a navigation. Use left lightgun stick. R2 = Shoot. R1 = Hide or reload, start = pause. dpad = menu navigation. X = confirm, circle = back, triangle = calibration confirm.
+Set wiimote gamepad in slot 7 and in slot 1 like a navigation. Use left lightgun stick. R2 = Shoot. R1 = Hide or reload, start = pause. dpad = menu navigation. X = confirm, circle = back, triangle = calibration confirm.
 To calibration you need press R2 few times, after shoot you need press triangle and after circle.
-Maybe for Razing Storm you need set slot 1 to keyboard and just set on wiimote dpad - WASD.
+Maybe for Razing Storm you need set slot 1 to keyboard and just set on wiimote dpad - WASD or up, down, left, right.
 
 ![](https://private-user-images.githubusercontent.com/66036249/380456904-507a833a-74ac-4dc2-b9ad-85a329364f27.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzAwMzQwNTgsIm5iZiI6MTczMDAzMzc1OCwicGF0aCI6Ii82NjAzNjI0OS8zODA0NTY5MDQtNTA3YTgzM2EtNzRhYy00ZGMyLWI5YWQtODVhMzI5MzY0ZjI3LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMjclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDI3VDEyNTU1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTg5YmE0YTFjOGY4ZjZiMjY2ZGQxZmFhODQxZGM1YmRlZGVhMTMwZWVhOTU5ZDU1ZmJhMDUwYzZlNzM3YzM3ODgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.xLtL1amR1Y6CLMnsTJb_ZdMLEEaUePTprE2-91gwNtk)
 
