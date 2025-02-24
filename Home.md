@@ -13,6 +13,6 @@ After installing official build you can replace files with latest build.
 
 Vigem bus 1.22 needs to be installed too.
 
-Items on touchmote that use calibration data (values from calibration tool needs to be placed on touchmote folder settings.json) are `LightBar Mouse`, `Left Light Stick` and `Right Light Stick` will use calibration data.
+Items on touchmote that use calibration data (values from calibration tool needs to be placed on touchmote folder settings.json) are `LightBar Mouse`, `Left Light Stick` and `Right Light Stick`.
 
 USE AT YOUR OWN RISK
