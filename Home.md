@@ -12,3 +12,5 @@ Calibration Tool https://www.mediafire.com/file/yuqgzeqrecp2o4o/Wiimote_Calibrat
 After installing official build you can replace files with latest build.
 
 Vigem bus 1.22 needs to be installed too.
+
+USE AT YOUR OWN RISK
