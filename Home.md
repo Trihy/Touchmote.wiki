@@ -6,13 +6,15 @@ You need to install official touchmote first https://www.mediafire.com/file/nzo9
 
 Latest build https://www.mediafire.com/file/kns9c3rnshqxcwk/Tmote+x64+2.4+apr25.rar/file
 
-Calibration Tool https://www.mediafire.com/file/yuqgzeqrecp2o4o/Wiimote_Calibration_2.0_JSON.rar/file
+Calibration Tool https://www.mediafire.com/file/rmn6japynvcp6q4/Wiimote+Calibration+2.0.1+JSON.rar/file
 
 
 After installing official build you can replace files with latest build.
 
 Vigem bus 1.22 needs to be installed too.
 
-Items on touchmote that use calibration data (values from calibration tool needs to be placed on touchmote folder settings.json) are `LightBar Mouse`, `Left Stick Light` and `Right Stick Light`.
+Calibration Tool is a separate app. Once you run it, follow the instructions and you will get calibration data (4 values). You need to put those values on touchmote folder settings.json You will find the same names there. Just put your values.
+
+Items on touchmote that use calibration data are `LightBar Mouse`, `Left Stick Light` and `Right Stick Light`.
 
 USE AT YOUR OWN RISK
