@@ -15,9 +15,9 @@ Items on touchmote that use calibration data are `LightBar Mouse`, `Left Stick L
 
 After installing official build you can replace files with latest build.
 
--Vigem bus 1.22 needs to be installed.
+-Vigem bus 1.22 needs to be installed https://github.com/nefarius/ViGEmBus/releases
 
--And Faker Input https://github.com/Ryochan7/FakerInput/releases/tag/v0.1.0
+-And Faker Input https://github.com/Ryochan7/FakerInput/releases
 
 
 USE AT YOUR OWN RISK
