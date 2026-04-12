@@ -21,3 +21,8 @@ After installing official build you can replace files with latest build.
 
 
 USE AT YOUR OWN RISK
+
+
+-Balance Board Build https://www.mediafire.com/file/53ruhlhxbxvfstc/Tmote_4IR_x64_Balance_Board_Beta_Nov25.rar/file
+
+Now can use balance board as pedal or map any other action.
